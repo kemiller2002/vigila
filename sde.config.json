@@ -1,0 +1,26 @@
+{
+  "structuralReview": {
+    "excludePaths": [
+      "src/Vigila.Wasm/bin",
+      "src/Vigila.Wasm/obj",
+      "src/Vigila.Cli/bin",
+      "src/Vigila.Cli/obj",
+      "src/Vigila.Semantic/bin",
+      "src/Vigila.Semantic/obj",
+      "src/Vigila.Transition/bin",
+      "src/Vigila.Transition/obj",
+      "src/Vigila.Application/bin",
+      "src/Vigila.Application/obj",
+      "src/Vigila.Host.GitHub/bin",
+      "src/Vigila.Host.GitHub/obj",
+      "tests/Vigila.Semantic.Tests/bin",
+      "tests/Vigila.Semantic.Tests/obj",
+      "tests/Vigila.Transition.Tests/bin",
+      "tests/Vigila.Transition.Tests/obj",
+      "tests/Vigila.Application.Tests/bin",
+      "tests/Vigila.Application.Tests/obj",
+      "tests/Vigila.Host.GitHub.Tests/bin",
+      "tests/Vigila.Host.GitHub.Tests/obj"
+    ]
+  }
+}

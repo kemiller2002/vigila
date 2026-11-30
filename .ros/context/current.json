@@ -4,7 +4,7 @@
   "repository": "vigila",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-17T23:34:36.199Z",
-  "updatedAt": "2026-11-26T00:29:03Z",
+  "updatedAt": "2026-11-30T08:03:35Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1151,6 +1151,61 @@
         "EXE-20261126T002231212Z-b4163c9a"
       ],
       "completedAt": "2026-11-26T00:29:03Z"
+    },
+    {
+      "id": "WI-0019",
+      "type": "task",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-11-30T08:03:35Z",
+      "telemetryExecutionIds": [
+        "EXE-20261130T080338058Z-d3692faf"
+      ]
+    },
+    {
+      "id": "WI-0020",
+      "type": "task",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-11-30T08:03:35Z",
+      "telemetryExecutionIds": [
+        "EXE-20261130T080338395Z-13747596"
+      ]
+    },
+    {
+      "id": "WI-0025",
+      "type": "task",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-11-30T08:03:35Z",
+      "telemetryExecutionIds": [
+        "EXE-20261130T080338780Z-068bfc08"
+      ]
+    },
+    {
+      "id": "WI-0026",
+      "type": "task",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-11-30T08:03:35Z",
+      "telemetryExecutionIds": [
+        "EXE-20261130T080339077Z-9acef5a3"
+      ]
+    },
+    {
+      "id": "WI-0028",
+      "type": "task",
+      "state": "active",
+      "semanticState": "active",
+      "evidence": [],
+      "updatedAt": "2026-11-30T08:03:35Z",
+      "telemetryExecutionIds": [
+        "EXE-20261130T080339381Z-fbcd0069"
+      ]
     }
   ]
 }

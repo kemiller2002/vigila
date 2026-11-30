@@ -11,8 +11,11 @@ module Vigila.Application.ConnectionTests
 
 open System.Text.Json
 open Xunit
+open Vigila.Transition.Connection
 open Vigila.Application.Connection
 open Vigila.Application.Dispatch
+open Vigila.Application.Projection
+open Vigila.Application.Boundary
 
 // ---------------------------------------------------------------------------
 // Driving the engine

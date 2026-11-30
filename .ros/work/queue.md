@@ -24,16 +24,16 @@
 | WI-0016 | Verify the composed browser path end to end with Playwright (SDE conformance F-5) | complete |  | medium |
 | WI-0017 | Hand-write the Limen host-boundary JSON and close the effects algebra (SDE conformance F-4) | complete |  | medium |
 | WI-0018 | Replace the view-binding grep with a projection agreement test (SDE conformance F-6) | complete |  | medium |
-| WI-0019 | Write SDE-MAP.md with a manifest or a recorded not-needed reason per area (SDE conformance F-1, F-2) | captured |  | medium |
-| WI-0020 | Add sde.config.json excluding build output from structural review (SDE conformance F-10) | captured |  | medium |
+| WI-0019 | Write SDE-MAP.md with a manifest or a recorded not-needed reason per area (SDE conformance F-1, F-2) | ready |  | medium |
+| WI-0020 | Add sde.config.json excluding build output from structural review (SDE conformance F-10) | ready |  | medium |
 | WI-0021 | Decide how a refused capture is communicated in the UI; error/hasError are projected but unreachable (browser suite WI-0016) | captured |  | medium |
 | WI-0022 | Decide whether to take the Limen 0.6.x upgrade (repo initialized at 0.5.1) | complete |  | medium |
 | WI-0023 | Implement the connection flow: setup, validation and disconnect (VIG-SEC-001..012) | complete |  | medium |
 | WI-0024 | Re-evaluate the build against the SDE method and record current conformance (follow-up to WI-0015) | complete | sde,architecture | medium |
-| WI-0025 | Move connection transitions and effect interpretation into Vigila.Transition, or record a deviation (SDE conformance G-1) | captured |  | medium |
-| WI-0026 | Route the Dispatch boundary Aegis scope through Ports.scopeFor or remove scopeFor (SDE conformance G-2) | captured |  | medium |
+| WI-0025 | Move connection transitions and effect interpretation into Vigila.Transition, or record a deviation (SDE conformance G-1) | ready |  | medium |
+| WI-0026 | Route the Dispatch boundary Aegis scope through Ports.scopeFor or remove scopeFor (SDE conformance G-2) | ready |  | medium |
 | WI-0027 | Attribute or declare the 22 unattributed commits on main since 2026-09-23 and restore PR-only path to main (SDE conformance G-3) | captured |  | medium |
-| WI-0028 | Bring VIG-SHR requirements into the traceability count and heading convention (SDE conformance G-4) | captured |  | medium |
+| WI-0028 | Bring VIG-SHR requirements into the traceability count and heading convention (SDE conformance G-4) | ready |  | medium |
 | WI-0029 | Failure semantics: explicit HTTP classification with bounded retry, typed CLI exit codes, injected id source (Echelon VIG-F2, VIG-F3, VIG-F6; builds on #25) | complete | quality | high |
 | WI-0030 | Time-capability ownership debt: Vigila.Semantic.Time duplicates a portfolio time capability that no repository owns (Chrona is a time-tracking app). Next: when Echelon names an owner, seed it from Time.fs and migrate behind the Clock port; do not depend on Chrona. | captured |  | medium |
 | WI-0031 | Upgrade Limen to 0.7.0 (@echelon-foundry/limen): pinned verify workflow; fix LIMEN009 findings (Host.GitHub is a host, not engine; IntegrationWire System.IO MemoryStream) | complete |  | medium |

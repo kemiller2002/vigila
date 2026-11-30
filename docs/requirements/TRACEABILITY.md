@@ -3,7 +3,7 @@ id: REQ-TRACE
 title: Source section to requirement traceability
 status: draft
 created: 2026-09-18
-updated: 2026-09-23
+updated: 2026-11-30
 ---
 
 # Traceability
@@ -199,13 +199,44 @@ Sections §55–§99 are v0.3. Sections §100–§143 are v0.4. Sections §144�
 | §150 | Folio usage | `PLAT-042`–`PLAT-048` |
 | §151 | Cross-platform composition and enforcement | `PLAT-050`–`PLAT-053` |
 
+## Shared capabilities (no numbered source section)
+
+`SHARED-CAPABILITIES.md` is not derived from the five source documents; its
+requirements come from the Echelon platform policy and the Aegis, Forma and
+Folio consumer contracts. They use the same `#### VIG-` heading as every other
+requirement, so the mechanical count `grep -c '^#### VIG-' docs/requirements/*.md`
+covers them (WI-0028, conformance finding G-4).
+
+| Source | Topic | Requirements |
+|---|---|---|
+| Platform policy | Shared capabilities are normative; completion evidence | `SHR-001`, `SHR-040` |
+| Aegis contract | Operational boundaries; fault presentation | `SHR-010`, `SHR-011` |
+| Forma contract | Interactive UI; Forma and Folio separation | `SHR-020`, `SHR-031` |
+| Folio contract | Printable document surfaces | `SHR-030` |
+
+### Implementation coverage of `SHR`
+
+Status vocabulary follows Chrona's `implementation-gap-analysis.md`: `tested`
+(implemented, with a test that would fail on regression), `partial`, `missing`,
+and `n/a` (no applicable surface yet, with the reason).
+
+| Requirement | Status | Evidence |
+|---|---|---|
+| `VIG-SHR-001` | `tested` | `Directory.Packages.props` pins `EchelonFoundry.Aegis.Core` 2.0.2; `package.json` pins Forma 1.0.1, Folio 0.4.1 and Limen 0.9.1 to releases. `package-lock.json` is committed. |
+| `VIG-SHR-010` | `tested` | `Boundary.handle` runs `step` inside `Aegis.capture`; `tests/Vigila.Application.Tests` covers classification; `tests/browser/operational-fault.spec.js` covers the browser path. |
+| `VIG-SHR-011` | `tested` | `tests/browser/operational-fault.spec.js` asserts the fault is rendered in the Forma fault element from the projected Aegis presentation. |
+| `VIG-SHR-020` | `tested` | `web/index.html` consumes the pinned Forma package; `tests/conformance/app.spec.js` and `npm run ui:conformance` cover 320px, keyboard and non-colour state. |
+| `VIG-SHR-030` | `n/a` | No printable, PDF or paginated artifact is produced yet. Folio is installed and `web/index.html` registers its primitives; the first printable feature activates the obligation. |
+| `VIG-SHR-031` | `partial` | The Forma side is tested (see `SHR-020`). The Folio side has no printable surface to test. |
+| `VIG-SHR-040` | `partial` | Evidence exists for Aegis (`SHR-010`) and Forma (`SHR-020`); none for Folio print or PDF until a printable surface exists. |
+
 ## Coverage
 
 | | Count |
 |---|---|
 | Source sections | 151 (plus 11 `§47.x` subsections and 3 `§0.x` subsections) |
 | Sections with no mapped requirement | **0** |
-| Distinct requirements | 301 |
+| Distinct requirements | 308 (301 section-derived plus 7 `SHR`) |
 
 ### By area
 
@@ -223,7 +254,8 @@ Sections §55–§99 are v0.3. Sections §100–§143 are v0.4. Sections §144�
 | `TST` — testing and documentation | 13 |
 | `SCOPE` — scope | 6 |
 | `PLAT` — shared platform dependencies | 35 |
-| **Total** | **301** |
+| `SHR` — shared Echelon capabilities | 7 |
+| **Total** | **308** |
 
 ### By release
 

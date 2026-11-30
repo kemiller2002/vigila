@@ -42,9 +42,9 @@ type HttpEffect =
       Body: string option
       TimeoutMs: int }
 
-/// The four capabilities Limen's protocol declares. Vigila requests none of
-/// them yet; the set is complete so that it mirrors the protocol rather than
-/// the subset one feature happened to need.
+/// The four capabilities Limen's protocol declares. The connection flow
+/// issues `Http` and `Storage`; the set is complete so that it mirrors the
+/// protocol rather than the subset one feature happened to need.
 type Effect =
     | Http of HttpEffect
     | Storage of correlationId: string * operation: StorageOperation
