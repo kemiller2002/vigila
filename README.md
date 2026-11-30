@@ -37,6 +37,10 @@ Vigila is a validated discipline, method, or product merely because
 the repository follows a rigorous process. Measure whether the process improves
 decisions, traceability, handoffs, and rework relative to the declared baseline.
 
+## Navigation
+
+[`SDE-MAP.md`](SDE-MAP.md) routes each semantic area to its location and manifest. Requirements are in [`docs/requirements/`](docs/requirements/); the latest SDE conformance evaluation is [`docs/architecture/SDE-CONFORMANCE-2026-09-25.md`](docs/architecture/SDE-CONFORMANCE-2026-09-25.md).
+
 ## License
 
 Source available under PolyForm Noncommercial 1.0.0 for permitted noncommercial uses. Commercial use requires a separate license from Echelon Foundry. Previously distributed versions remain subject to the licenses under which they were released.

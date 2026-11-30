@@ -8,12 +8,12 @@ return;
 // browser interop (.sde/architecture/FOUR-TIER-ARCHITECTURE.md).
 //
 // A pure marshalling shim. It forwards a JSON string to
-// Vigila.Application.Dispatch.handle and returns whatever that returns. It must
+// Vigila.Application.Boundary.handle and returns whatever that returns. It must
 // never contain a business decision: every application rule lives in F#, in
 // Vigila.Semantic, Vigila.Transition and Vigila.Application.
 public partial class VigilaWasm
 {
     [JSExport]
     internal static string Dispatch(string messageJson) =>
-        Vigila.Application.Dispatch.handle(messageJson);
+        Vigila.Application.Boundary.handle(messageJson);
 }

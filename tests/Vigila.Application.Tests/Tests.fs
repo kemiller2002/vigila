@@ -3,6 +3,8 @@ module Vigila.Application.Tests
 open System.Text.Json
 open Xunit
 open Vigila.Application.Dispatch
+open Vigila.Application.Projection
+open Vigila.Application.Boundary
 
 // The engine's whole surface is JSON in, JSON out, so the tests drive it the
 // way the kernel does rather than reaching past it.

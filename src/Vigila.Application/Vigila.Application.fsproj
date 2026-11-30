@@ -20,6 +20,8 @@
     <Compile Include="Effects.fs" />
     <Compile Include="Connection.fs" />
     <Compile Include="Dispatch.fs" />
+    <Compile Include="Projection.fs" />
+    <Compile Include="Boundary.fs" />
   </ItemGroup>
 
   <ItemGroup>

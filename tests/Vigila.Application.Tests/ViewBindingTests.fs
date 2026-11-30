@@ -18,6 +18,8 @@ open System.Text.Json
 open System.Text.RegularExpressions
 open Xunit
 open Vigila.Application.Dispatch
+open Vigila.Application.Projection
+open Vigila.Application.Boundary
 
 /// Walks up from the test assembly until the repository root is found.
 ///

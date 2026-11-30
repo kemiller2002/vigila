@@ -15,6 +15,7 @@
 
   <ItemGroup>
     <Compile Include="Transitions.fs" />
+    <Compile Include="Connection.fs" />
   </ItemGroup>
 
   <ItemGroup>

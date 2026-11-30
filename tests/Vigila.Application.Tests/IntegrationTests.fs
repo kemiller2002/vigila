@@ -727,8 +727,8 @@ let ``core capture works with no registry and no integration configured`` () =
     let event name value =
         $"""{{"kind":"Event","event":{{"kind":"Event","name":"%s{name}","value":"%s{value}"}}}}"""
 
-    let typed, _ = Dispatch.step Dispatch.initial (event "titleChanged" "Standalone capture")
-    let _, json = Dispatch.step typed """{"kind":"Event","event":{"kind":"Event","name":"capture"}}"""
+    let typed, _ = Boundary.step Dispatch.initial (event "titleChanged" "Standalone capture")
+    let _, json = Boundary.step typed """{"kind":"Event","event":{"kind":"Event","name":"capture"}}"""
     let view = JsonDocument.Parse(json).RootElement.GetProperty "view"
 
     Assert.Equal(1, view.GetProperty("itemCount").GetInt32())
