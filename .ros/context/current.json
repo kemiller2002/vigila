@@ -4,7 +4,7 @@
   "repository": "vigila",
   "actor": "anthropic/claude-code",
   "startedAt": "2026-09-17T23:34:36.199Z",
-  "updatedAt": "2026-11-30T08:03:35Z",
+  "updatedAt": "2026-11-30T08:05:29Z",
   "baselineDirtyPaths": [],
   "workItems": [
     {
@@ -1155,57 +1155,152 @@
     {
       "id": "WI-0019",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-30T08:03:35Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Vigila.Transition/Connection.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Vigila.Transition.Tests/ConnectionTransitionTests.fs"
+        },
+        {
+          "type": "docs",
+          "path": "SDE-MAP.md"
+        }
+      ],
+      "updatedAt": "2026-11-30T08:05:29Z",
       "telemetryExecutionIds": [
         "EXE-20261130T080338058Z-d3692faf"
-      ]
+      ],
+      "completedAt": "2026-11-30T08:05:29Z",
+      "conclusion": "Closed SDE conformance F-1/F-2, F-10, G-1, G-2, G-4; dotnet 295 passed, playwright 27 passed"
     },
     {
       "id": "WI-0020",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-30T08:03:35Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Vigila.Transition/Connection.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Vigila.Transition.Tests/ConnectionTransitionTests.fs"
+        },
+        {
+          "type": "docs",
+          "path": "SDE-MAP.md"
+        }
+      ],
+      "updatedAt": "2026-11-30T08:05:29Z",
       "telemetryExecutionIds": [
         "EXE-20261130T080338395Z-13747596"
-      ]
+      ],
+      "completedAt": "2026-11-30T08:05:29Z",
+      "conclusion": "Closed SDE conformance F-1/F-2, F-10, G-1, G-2, G-4; dotnet 295 passed, playwright 27 passed"
     },
     {
       "id": "WI-0025",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-30T08:03:35Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Vigila.Transition/Connection.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Vigila.Transition.Tests/ConnectionTransitionTests.fs"
+        },
+        {
+          "type": "docs",
+          "path": "SDE-MAP.md"
+        }
+      ],
+      "updatedAt": "2026-11-30T08:05:29Z",
       "telemetryExecutionIds": [
         "EXE-20261130T080338780Z-068bfc08"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "0430e6a1496b0dc5b83e2762",
+        "recordedAt": "2026-11-30T08:05:29Z",
+        "executionId": "EXE-20261130T080338780Z-068bfc08",
+        "repository": "vigila",
+        "branch": "claude/vigila-sde-conformance",
+        "commit": "b63d7abfd40a7b594f6457144f252c3861a3b5c4",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/vigila"
+        },
+        "remoteBranch": "claude/vigila-sde-conformance",
+        "remoteCommit": "b63d7abfd40a7b594f6457144f252c3861a3b5c4",
+        "summary": "Tier 2 connection machine, Dispatch split, SDE-MAP, sde.config, SHR traceability; dotnet 295 passed, playwright 27 passed",
+        "nextAction": "Complete items and open draft PR",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-11-30T08:05:29Z",
+      "conclusion": "Closed SDE conformance F-1/F-2, F-10, G-1, G-2, G-4; dotnet 295 passed, playwright 27 passed"
     },
     {
       "id": "WI-0026",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-30T08:03:35Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Vigila.Transition/Connection.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Vigila.Transition.Tests/ConnectionTransitionTests.fs"
+        },
+        {
+          "type": "docs",
+          "path": "SDE-MAP.md"
+        }
+      ],
+      "updatedAt": "2026-11-30T08:05:29Z",
       "telemetryExecutionIds": [
         "EXE-20261130T080339077Z-9acef5a3"
-      ]
+      ],
+      "completedAt": "2026-11-30T08:05:29Z",
+      "conclusion": "Closed SDE conformance F-1/F-2, F-10, G-1, G-2, G-4; dotnet 295 passed, playwright 27 passed"
     },
     {
       "id": "WI-0028",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-11-30T08:03:35Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "implementation",
+          "path": "src/Vigila.Transition/Connection.fs"
+        },
+        {
+          "type": "tests",
+          "path": "tests/Vigila.Transition.Tests/ConnectionTransitionTests.fs"
+        },
+        {
+          "type": "docs",
+          "path": "SDE-MAP.md"
+        }
+      ],
+      "updatedAt": "2026-11-30T08:05:29Z",
       "telemetryExecutionIds": [
         "EXE-20261130T080339381Z-fbcd0069"
-      ]
+      ],
+      "completedAt": "2026-11-30T08:05:29Z",
+      "conclusion": "Closed SDE conformance F-1/F-2, F-10, G-1, G-2, G-4; dotnet 295 passed, playwright 27 passed"
     }
   ]
 }
